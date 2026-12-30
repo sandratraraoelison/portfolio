@@ -18,6 +18,7 @@ export const fr = {
     performance: "Construire", performanceDesc: "React, Next.js, Node.js et API REST",
     design: "Fiabiliser", designDesc: "Débogage, validation et tests fonctionnels",
     innovation: "Explorer", innovationDesc: "IoT, gestion de l’énergie et transmission laser",
+    figuresYears: "ans d’expérience en développement", figuresProjects: "dossiers détaillés", figuresRoles: "expériences professionnelles",
   },
   skills: {
     title: "Compétences", frontend: "Frontend", backend: "Backend", tools: "Outils",
@@ -47,6 +48,6 @@ export const fr = {
     email: "Email", emailValue: "raoelisonsandratra@gmail.com", phone: "Téléphone", phoneValue: "+261 34 76 883 76",
     location: "Localisation", locationValue: "Antananarivo, Madagascar", networks: "Réseaux", name: "Nom", message: "Message", send: "Préparer le courriel",
   },
-  footer: { role: "Développeur Fullstack JS", rights: "Tous droits réservés." },
+  footer: { role: "Développeur Fullstack JS", rights: "Tous droits réservés.", backToTop: "Retour en haut" },
   accessibility: { switchToDark: "Activer le thème sombre", switchToLight: "Activer le thème clair", chooseLanguage: "Choisir la langue" },
 };

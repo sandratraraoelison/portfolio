@@ -4,28 +4,10 @@
 
 import { useTranslation } from "../../hooks/useTranslation";
 import { useLanguage } from "../../context/useLanguage";
-import { experiences } from "../../data/experience";
+import { getExperienceYears } from "../../utils/experienceYears";
 import { Typewriter } from "../common/Typewriter";
 import { Button } from "../common/Button";
 import styles from "./HeroSection.module.css";
-
-const getExperienceYears = () => {
-  const years = experiences
-    .filter((item) => /développeur|developer/i.test(item.position))
-    .map((item) => {
-      const match = item.period.match(/\d{4}/g);
-      return match ? Number(match[0]) : null;
-    })
-    .filter((year): year is number => year !== null);
-
-  if (years.length === 0) {
-    return 3;
-  }
-
-  const earliest = Math.min(...years);
-  const currentYear = new Date().getFullYear();
-  return Math.max(1, currentYear - earliest);
-};
 
 export const HeroSection = () => {
   const t = useTranslation();

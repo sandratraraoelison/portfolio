@@ -40,6 +40,9 @@ export const SkillsSection = () => {
                     return (
                       <div key={skill.id} className={styles.skill}>
                         <span className={styles.skillName}>{name}</span>
+                        <span className={styles.skillLevel} aria-hidden="true">
+                          {t.skills.levels[skill.level]}
+                        </span>
                         <div
                           className={styles.skillBar}
                           role="progressbar"

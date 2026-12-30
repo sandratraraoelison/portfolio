@@ -13,11 +13,13 @@
 .icon { color:var(--primary); font:16px var(--mono); }
 .categoryHeader h3 { font-size:1.4rem; letter-spacing:-.03em; }
 .skillsList { display:flex; flex-direction:column; gap:22px; }
+.skill { display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:center; gap:8px 12px; }
 .skillName { font-size:.9rem; font-weight:600; }
-.skillBar { height:3px; background:var(--border); margin-top:10px; }
-.skillFill { height:100%; background:var(--primary); }
+.skillLevel { font:11px var(--mono); color:var(--text-light); white-space:nowrap; }
+.skillBar { grid-column:1/-1; height:5px; background:var(--border); border-radius:999px; overflow:hidden; }
+.skillFill { height:100%; border-radius:inherit; background:linear-gradient(90deg,var(--primary),var(--accent)); }
 .level-beginner { width:30%; } .level-intermediate { width:60%; } .level-advanced { width:100%; }
 @media(max-width:850px) { .content { grid-template-columns:1fr; } }
 
-.category { transition:border-color var(--motion-medium) ease, transform var(--motion-medium) var(--ease-out); }
-@media(hover:hover) { .category:hover { border-color:var(--primary); transform:translateY(-4px); } }
+.category { transition:border-color var(--motion-medium) ease, transform var(--motion-medium) var(--ease-out), box-shadow var(--motion-medium) ease; }
+@media(hover:hover) { .category:hover { border-color:var(--primary); transform:translateY(-4px); box-shadow:var(--shadow-hover); } }

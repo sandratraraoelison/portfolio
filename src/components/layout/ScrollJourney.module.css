@@ -12,7 +12,7 @@
 .step[aria-current] .label { color:var(--primary); font-weight:600; }
 .step:hover .number { border-color:var(--primary); }
 @media(max-width:1430px) {
-  .journey { right:24px; left:24px; top:auto; bottom:12px; translate:none; width:min(360px,calc(100% - 48px)); margin:auto; background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:10px 14px; box-shadow:var(--shadow); }
+  .journey { right:24px; left:24px; top:auto; bottom:calc(12px + env(safe-area-inset-bottom, 0px)); translate:none; width:min(360px,calc(100% - 48px)); margin:auto; background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:10px 14px; box-shadow:var(--shadow); }
   .caption,.label { display:none; }
   .steps { flex-direction:row; gap:0; justify-content:space-between; }
   .track { left:16px; right:16px; top:16px; bottom:auto; width:auto; height:1px; }

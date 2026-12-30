@@ -18,6 +18,7 @@ export const en = {
     performance: "Build", performanceDesc: "React, Next.js, Node.js and REST APIs",
     design: "Make reliable", designDesc: "Debugging, validation and functional testing",
     innovation: "Explore", innovationDesc: "IoT, household energy and laser communication",
+    figuresYears: "years of development experience", figuresProjects: "detailed cases", figuresRoles: "professional roles",
   },
   skills: {
     title: "Skills", frontend: "Frontend", backend: "Backend", tools: "Tools",
@@ -47,6 +48,6 @@ export const en = {
     email: "Email", emailValue: "raoelisonsandratra@gmail.com", phone: "Phone", phoneValue: "+261 34 76 883 76",
     location: "Location", locationValue: "Antananarivo, Madagascar", networks: "Networks", name: "Name", message: "Message", send: "Prepare email",
   },
-  footer: { role: "Fullstack JS Developer", rights: "All rights reserved." },
+  footer: { role: "Fullstack JS Developer", rights: "All rights reserved.", backToTop: "Back to top" },
   accessibility: { switchToDark: "Switch to dark theme", switchToLight: "Switch to light theme", chooseLanguage: "Choose language" },
 };

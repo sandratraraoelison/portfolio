@@ -12,22 +12,21 @@
 .content { display:grid; grid-template-columns:1fr 1fr; gap:80px; }
 .info { display:flex; flex-direction:column; gap:30px; }
 .infoItem { display:flex; gap:20px; min-width:0; }
-.infoIcon { color:var(--primary); font:18px var(--mono); width:24px; flex-shrink:0; }
+.infoIcon { color:var(--primary); width:24px; flex-shrink:0; display:flex; align-items:center; justify-content:center; min-height:44px; }
 .infoItem h3 { font-size:.8rem; text-transform:uppercase; letter-spacing:.08em; margin-bottom:8px; color:var(--text-light); }
 .infoItem a { overflow-wrap:anywhere; }
 .infoItem a:hover { color:var(--primary); text-decoration:underline; }
 .socialLinks { display:flex; gap:24px; }
+.socialLinks a { display:inline-flex; align-items:center; min-height:44px; }
 .form { display:flex; flex-direction:column; gap:22px; min-width:0; }
 .formNote { color:var(--text-light); font-size:.88rem; }
 .formGroup { display:flex; flex-direction:column; gap:8px; }
 .formGroup label { font-size:.85rem; font-weight:600; }
-.formGroup input,.formGroup textarea { width:100%; min-height:48px; padding:14px 16px; border:1px solid var(--border); background:var(--surface); color:var(--text); border-radius:6px; font-size:1rem; }
+.formGroup input,.formGroup textarea { width:100%; min-height:48px; padding:14px 16px; border:1px solid var(--border); background:var(--surface); color:var(--text); border-radius:var(--radius-control); font-size:1rem; }
 .formGroup textarea { resize:vertical; min-height:140px; }
 .successMessage { color:var(--primary); font-weight:600; }
 .successMessage p + p { margin-top:6px; font-weight:500; }
 .successMessage a { text-decoration:underline; }
-.infoIcon { display:flex; align-items:center; justify-content:center; min-height:44px; }
-.socialLinks a { display:inline-flex; align-items:center; min-height:44px; }
 @media(max-width:750px) { .content { grid-template-columns:1fr; gap:40px; } }
 
 .formGroup input,.formGroup textarea { transition:border-color var(--motion-fast) ease, background-color var(--motion-fast) ease; }

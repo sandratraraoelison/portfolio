@@ -1,8 +1,31 @@
-:root { --primary:#245747; --primary-dark:#193e33; --primary-light:#387562; --accent:#245747; --accent-soft:#e7ede7; --secondary:#686b63; --text:#252820; --text-light:#65695f; --surface:#fffefa; --surface-strong:#fffefa; --bg:#f6f5ef; --bg-light:#eeeee6; --bg-deep:#e5e6dc; --border:#dcded3; --shadow:0 8px 24px #2528200a; --code-bg:#eeeee6; --heading:'Segoe UI',sans-serif; --mono:Consolas,monospace; --radius:12px; --transition:180ms ease; color-scheme:light; }
-[data-theme="dark"] { --primary:#a7cfb8; --primary-dark:#c1dfce; --primary-light:#b5d8c4; --accent:#a7cfb8; --accent-soft:#263a2f; --text:#eeeFE6; --text-light:#aeb5a8; --surface:#20271f; --surface-strong:#20271f; --bg:#171d17; --bg-light:#20271f; --bg-deep:#303a2e; --border:#394235; --code-bg:#20271f; color-scheme:dark; }
+:root {
+  --primary:#245747; --primary-dark:#193e33; --primary-light:#387562;
+  --accent:#b85c40; --accent-soft:#e7ede7; --secondary:#686b63;
+  --text:#252820; --text-light:#65695f;
+  --surface:#fffefa; --surface-strong:#fffefa;
+  --bg:#f6f5ef; --bg-light:#eeeee6; --bg-deep:#e5e6dc;
+  --border:#dcded3;
+  --shadow:0 8px 24px #2528200a; --shadow-hover:0 12px 32px #25282016;
+  --code-bg:#eeeee6;
+  --heading:'Space Grotesk','Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif;
+  --body:'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif;
+  --mono:'JetBrains Mono',Consolas,ui-monospace,SFMono-Regular,Menlo,monospace;
+  --radius:12px; --radius-control:8px;
+  --transition:180ms ease; color-scheme:light;
+}
+[data-theme="dark"] {
+  --primary:#a7cfb8; --primary-dark:#c1dfce; --primary-light:#b5d8c4;
+  --accent:#f0a08a; --accent-soft:#263a2f;
+  --text:#eeefe6; --text-light:#aeb5a8;
+  --surface:#20271f; --surface-strong:#20271f;
+  --bg:#171d17; --bg-light:#20271f; --bg-deep:#303a2e;
+  --border:#394235;
+  --shadow:0 8px 24px #00000033; --shadow-hover:0 12px 32px #00000055;
+  --code-bg:#20271f; color-scheme:dark;
+}
 * { margin:0; padding:0; box-sizing:border-box; }
 html { scroll-behavior:smooth; scroll-padding-top:100px; }
-body { font-family:'Segoe UI',Arial,sans-serif; background:var(--bg); color:var(--text); line-height:1.7; -webkit-font-smoothing:antialiased; }
+body { font-family:var(--body); background:var(--bg); color:var(--text); line-height:1.7; -webkit-font-smoothing:antialiased; }
 #root { width:100%; min-height:100svh; }
 main { flex:1; }
 h1,h2,h3 { font-family:var(--heading); line-height:1.12; }

@@ -13,8 +13,11 @@ export const Footer = () => {
     <footer className={styles.footer}>
       <div className={styles.container}>
         <div className={styles.content}>
-          <h3>Sandratra Rolando RAOELISON</h3>
-          <p>{t.footer.role}</p>
+          <span className={styles.logo} aria-hidden="true">S.</span>
+          <div>
+            <h3>Sandratra Rolando RAOELISON</h3>
+            <p>{t.footer.role}</p>
+          </div>
         </div>
 
         <div className={styles.links}>
@@ -35,10 +38,13 @@ export const Footer = () => {
           <a href="mailto:raoelisonsandratra@gmail.com">Email</a>
         </div>
 
-        <div className={styles.copyright}>
+        <div className={styles.bottom}>
           <p>
             &copy; {currentYear} Sandratra Rolando RAOELISON. {t.footer.rights}
           </p>
+          <a href="#home" className={styles.backToTop}>
+            {t.footer.backToTop} <span aria-hidden="true">↑</span>
+          </a>
         </div>
       </div>
     </footer>

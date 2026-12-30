@@ -1,4 +1,4 @@
-.button { display:inline-flex; justify-content:center; align-items:center; gap:10px; border:1px solid transparent; border-radius:6px; font-weight:600; cursor:pointer; transition:background var(--transition),transform var(--transition); }
+.button { display:inline-flex; justify-content:center; align-items:center; gap:10px; border:1px solid transparent; border-radius:var(--radius-control); font-weight:600; cursor:pointer; transition:background var(--transition),transform var(--transition); }
 .button:hover:not(.disabled) { transform:translateY(-2px); }
 .primary { background:var(--primary); color:var(--bg); } .primary:hover { background:var(--primary-dark); }
 .secondary { background:transparent; color:var(--text); border-color:var(--border); } .secondary:hover { background:var(--bg-light); border-color:var(--text-light); }
