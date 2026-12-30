@@ -26,12 +26,12 @@ export const en = {
   },
   projects: {
     journal: "Project field notes / selected work",
-    processIntro: "Each case starts with a real context: the need, the approach, and what the available evidence supports.",
-    challenge: "The problem", approach: "The approach", outcome: "The outcome", learning: "The steps", evidenceLabel: "Available evidence", process: "Approach",
+    processIntro: "Each case starts with a real context: the need, the approach, then the outcome.",
+    challenge: "The problem", approach: "The approach", outcome: "The outcome", learning: "The steps", process: "Approach",
     filtersLabel: "Filter cases by topic",
-    categories: { all: "All cases", web: "Web development", quality: "Quality & testing", systems: "Systems & support", mobile: "Web & mobile apps" },
+    categories: { all: "All cases", web: "Web development", mobile: "Web & mobile apps" },
     title: "Case studies", allTitle: "Project field notes",
-    pageIntro: "Case studies drawn from my professional and academic experience.", pageDescription: "",
+    pageIntro: "Case studies drawn from my projects.", pageDescription: "",
     backToHome: "Back to home", viewSite: "Open demo", github: "Source code", viewAll: "View all cases →",
   },
   experience: {

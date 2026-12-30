@@ -37,7 +37,6 @@ export const ProjectCase = ({ project }: { project: Project }) => {
           <h4>{t.projects.learning}</h4>
           <ol className={styles.approach}>{content.approach.map((step) => <li key={step}>{step}</li>)}</ol>
         </section>
-        {content.evidence && <p className={styles.evidence}>{t.projects.evidenceLabel}: {content.evidence}</p>}
         {(project.link || project.github) && (
           <div className={styles.projectLinks}>
             {project.link && <a href={project.link} target="_blank" rel="noopener noreferrer">{t.projects.viewSite}<span aria-hidden="true">↗</span></a>}

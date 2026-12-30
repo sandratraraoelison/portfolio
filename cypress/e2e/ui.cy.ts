@@ -36,7 +36,7 @@ describe("UI interactions: mobile nav, language, theme", () => {
   it("keeps project cases within a narrow mobile viewport", () => {
     cy.viewport(320, 760);
     cy.visit("/#/all-projects");
-    cy.get("details").should("have.length", 6);
+    cy.get("details").should("have.length", 3);
     cy.document().its("documentElement.scrollWidth").should("be.lte", 320);
     cy.get("details summary").last().click();
     cy.get("details").last().should("have.attr", "open");

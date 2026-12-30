@@ -26,7 +26,7 @@ describe("Portfolio experience", () => {
     cy.location("hash").should("eq", "#/all-projects");
     cy.contains("Project field notes").should("be.visible");
     cy.contains("Back to home").should("be.visible");
-    cy.get("details").should("have.length", 8);
+    cy.get("details").should("have.length", 3);
     cy.get('a[href="https://soulmeet-web.vercel.app/"]').should("exist");
     cy.get('a[href="https://github.com/sandratraraoelison/card-game"]').should("exist");
     cy.get('a[href="https://github.com/sandratraraoelison/budget-zen"]').should("exist");

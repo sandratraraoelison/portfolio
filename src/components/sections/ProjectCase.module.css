@@ -36,7 +36,6 @@
 .approach { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; padding:0; list-style:none; counter-reset:steps; }
 .approach li { counter-increment:steps; display:flex; align-items:flex-start; gap:12px; min-width:0; padding:14px; border:1px solid var(--border); border-radius:6px; color:var(--text); font-size:.85rem; line-height:1.55; }
 .approach li::before { content:"0" counter(steps); flex:0 0 auto; color:var(--primary); font:11px var(--mono); }
-.evidence { margin-top:18px; color:var(--text-light); font-size:.76rem; }
 .projectLinks { display:flex; flex-wrap:wrap; gap:10px; margin-top:18px; }
 .projectLinks a { display:inline-flex; align-items:center; gap:8px; min-height:44px; padding:9px 13px; border:1px solid var(--border); border-radius:var(--radius-control); color:var(--primary); font-size:.86rem; font-weight:600; transition:background-color 180ms ease,border-color 180ms ease; }
 .projectLinks a:hover { background:var(--accent-soft); border-color:var(--primary); }

@@ -18,14 +18,13 @@ export interface Project {
   link?: string;
   github?: string;
   featured: boolean;
-  category: "web" | "quality" | "systems" | "mobile";
+  category: "web" | "mobile";
   context: string;
   challenge: string;
   approach: string[];
   outcome: string;
-  evidence: string;
   translations?: {
-    en?: Partial<Pick<Project, "title" | "description" | "imageAlt" | "context" | "challenge" | "approach" | "outcome" | "evidence">>;
+    en?: Partial<Pick<Project, "title" | "description" | "imageAlt" | "context" | "challenge" | "approach" | "outcome">>;
   };
 }
 
