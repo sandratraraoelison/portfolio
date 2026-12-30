@@ -7,6 +7,8 @@ import { useTranslation } from "../../hooks/useTranslation";
 import { Button } from "../common/Button";
 import styles from "./ContactSection.module.css";
 
+const CONTACT_EMAIL = "raoelisonsandratra@gmail.com";
+
 export const ContactSection = () => {
   const t = useTranslation();
   const [formData, setFormData] = useState({
@@ -15,6 +17,12 @@ export const ContactSection = () => {
     message: "",
   });
   const [draftReady, setDraftReady] = useState(false);
+
+  const subject = encodeURIComponent(`Portfolio contact — ${formData.name}`);
+  const body = encodeURIComponent(
+    `${formData.message}\n\n— ${formData.name}\n${formData.email}`,
+  );
+  const mailtoHref = `mailto:${CONTACT_EMAIL}?subject=${subject}&body=${body}`;
 
   const handleChange = (
     e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>,
@@ -28,14 +36,8 @@ export const ContactSection = () => {
 
   const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    const subject = encodeURIComponent(`Portfolio contact — ${formData.name}`);
-    const body = encodeURIComponent(
-      `${formData.message}\n\n— ${formData.name}\n${formData.email}`,
-    );
     setDraftReady(true);
-    window.location.assign(
-      `mailto:raoelisonsandratra@gmail.com?subject=${subject}&body=${body}`,
-    );
+    window.location.assign(mailtoHref);
   };
 
   return (
@@ -50,8 +52,8 @@ export const ContactSection = () => {
               <span className={styles.infoIcon} aria-hidden="true">@</span>
               <div>
                 <h3>{t.contact.email}</h3>
-                <a href="mailto:raoelisonsandratra@gmail.com">
-                  raoelisonsandratra@gmail.com
+                <a href={`mailto:${CONTACT_EMAIL}`}>
+                  {CONTACT_EMAIL}
                 </a>
               </div>
             </div>
@@ -143,7 +145,13 @@ export const ContactSection = () => {
             </Button>
 
             {draftReady && (
-              <p className={styles.successMessage} role="status" aria-live="polite">{t.contact.draftReady}</p>
+              <div className={styles.successMessage} role="status" aria-live="polite">
+                <p>{t.contact.draftReady}</p>
+                <p>
+                  {t.contact.fallback}{" "}
+                  <a href={mailtoHref}>{CONTACT_EMAIL}</a>
+                </p>
+              </div>
             )}
           </form>
         </div>

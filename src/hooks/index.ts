@@ -3,5 +3,4 @@
  * Centralise les importations
  */
 
-export { useAsync } from "./useAsync";
 export { useTranslation } from "./useTranslation";

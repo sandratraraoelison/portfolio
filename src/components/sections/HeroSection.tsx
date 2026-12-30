@@ -11,6 +11,7 @@ import styles from "./HeroSection.module.css";
 
 const getExperienceYears = () => {
   const years = experiences
+    .filter((item) => /développeur|developer/i.test(item.position))
     .map((item) => {
       const match = item.period.match(/\d{4}/g);
       return match ? Number(match[0]) : null;
@@ -88,7 +89,7 @@ export const HeroSection = () => {
             <div className={styles.terminalBody}>
               <p className={styles.command}><span className={styles.terminalPrompt} aria-hidden="true">$ </span><Typewriter text="cat developer.js" delay={500} duration={650} /></p>
               <pre className={styles.code}><Typewriter
-                text={`const developer = {\n  name: "Sandratra",\n  role: "Fullstack JS",\n  stack: [\n    "React",\n    "TypeScript",\n    "Vite"\n  ]\n};`}
+                text={`const developer = {\n  name: "Sandratra",\n  role: "Fullstack JS",\n  stack: [\n    "React",\n    "TypeScript",\n    "Next.js",\n    "NestJS"\n  ]\n};`}
                 delay={1300}
                 duration={2200}
               /></pre>

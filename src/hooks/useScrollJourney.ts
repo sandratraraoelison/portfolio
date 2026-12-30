@@ -1,4 +1,4 @@
-﻿import { useEffect, type RefObject } from "react";
+import { useEffect, type RefObject } from "react";
 
 /** One frame per scroll update; measurements never trigger React renders. */
 export function useScrollJourney(ref: RefObject<HTMLElement | null>) {

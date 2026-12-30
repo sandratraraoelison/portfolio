@@ -1,4 +1,4 @@
-﻿describe("UI interactions: mobile nav, language, theme", () => {
+describe("UI interactions: mobile nav, language, theme", () => {
   beforeEach(() => {
     cy.clearLocalStorage();
     cy.visit("/");

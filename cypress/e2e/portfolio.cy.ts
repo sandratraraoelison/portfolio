@@ -1,4 +1,4 @@
-﻿describe("Portfolio experience", () => {
+describe("Portfolio experience", () => {
   beforeEach(() => {
     cy.clearLocalStorage();
     cy.visit("/", {

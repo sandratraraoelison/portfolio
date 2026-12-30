@@ -3,4 +3,3 @@
  */
 
 export { classNames } from "./classNameUtils";
-export { AppError, formatError, logError } from "./errorHandling";

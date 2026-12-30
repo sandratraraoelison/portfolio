@@ -1,4 +1,4 @@
-﻿import type { Project } from "../../types/portfolio";
+import type { Project } from "../../types/portfolio";
 import { useTranslation } from "../../hooks/useTranslation";
 import { useLanguage } from "../../context/useLanguage";
 import styles from "./ProjectCase.module.css";
@@ -25,7 +25,7 @@ export const ProjectCase = ({ project }: { project: Project }) => {
       <div className={styles.body}>
         {project.image && (
           <figure className={styles.projectVisual}>
-            <img src={project.image} alt={t.projects.soulmeetImageAlt} loading="lazy" decoding="async" />
+            <img src={project.image} alt={content.imageAlt} loading="lazy" decoding="async" />
           </figure>
         )}
         <p className={styles.description}>{content.description}</p>

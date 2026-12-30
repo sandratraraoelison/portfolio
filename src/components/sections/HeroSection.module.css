@@ -1,4 +1,4 @@
-﻿.hero { padding:90px 32px 80px; }
+.hero { padding:90px 32px 80px; }
 .container { max-width:1160px; margin:auto; display:grid; grid-template-columns:1.4fr 1fr; align-items:center; gap:72px; }
 .greeting { max-width:48ch; font:12px/1.7 var(--mono); text-transform:uppercase; letter-spacing:.1em; color:var(--primary); margin-bottom:26px; }
 .title { font-size:clamp(2.8rem,5vw,4.6rem); line-height:1.04; letter-spacing:-.065em; font-weight:650; margin-bottom:24px; overflow-wrap:normal; }

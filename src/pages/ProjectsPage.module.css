@@ -1,4 +1,4 @@
-﻿.page { padding:64px 32px 100px; min-height:100vh; }
+.page { padding:64px 32px 100px; min-height:100vh; }
 .heroSection,.gridSection { max-width:1160px; margin:auto; }
 .heroSection { padding:0 0 48px; margin-bottom:40px; border-bottom:1px solid var(--border); }
 .heroContent { max-width:760px; }

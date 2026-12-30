@@ -1,8 +1,11 @@
-﻿export interface Skill {
+export interface Skill {
   id: string;
   name: string;
   category: "frontend" | "backend" | "tools";
   level: "beginner" | "intermediate" | "advanced";
+  translations?: {
+    en?: Partial<Pick<Skill, "name">>;
+  };
 }
 
 export interface Project {
@@ -10,6 +13,7 @@ export interface Project {
   title: string;
   description: string;
   image: string;
+  imageAlt: string;
   technologies: string[];
   link?: string;
   github?: string;
@@ -21,7 +25,7 @@ export interface Project {
   outcome: string;
   evidence: string;
   translations?: {
-    en?: Partial<Pick<Project, "title" | "description" | "context" | "challenge" | "approach" | "outcome" | "evidence">>;
+    en?: Partial<Pick<Project, "title" | "description" | "imageAlt" | "context" | "challenge" | "approach" | "outcome" | "evidence">>;
   };
 }
 
@@ -32,12 +36,7 @@ export interface Experience {
   period: string;
   description: string;
   technologies: string[];
-}
-
-export interface Testimonial {
-  id: string;
-  author: string;
-  role: string;
-  content: string;
-  avatar?: string;
+  translations?: {
+    en?: Partial<Pick<Experience, "position" | "period" | "description" | "technologies">>;
+  };
 }

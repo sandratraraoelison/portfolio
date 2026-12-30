@@ -14,7 +14,7 @@ export const Footer = () => {
       <div className={styles.container}>
         <div className={styles.content}>
           <h3>Sandratra Rolando RAOELISON</h3>
-          <p>Développeur Fullstack JS</p>
+          <p>{t.footer.role}</p>
         </div>
 
         <div className={styles.links}>

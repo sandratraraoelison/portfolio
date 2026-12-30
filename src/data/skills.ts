@@ -32,6 +32,7 @@ export const skills: Skill[] = [
     name: "Intelligence Artificielle",
     category: "tools",
     level: "intermediate",
+    translations: { en: { name: "Artificial Intelligence" } },
   },
   {
     id: "9",
