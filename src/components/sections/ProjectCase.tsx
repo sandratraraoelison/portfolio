@@ -29,6 +29,7 @@ export const ProjectCase = ({ project }: { project: Project }) => {
           </figure>
         )}
         <p className={styles.description}>{content.description}</p>
+        <div className={styles.role}><h4>{t.projects.roleLabel}</h4><p>{content.role}</p></div>
         <div className={styles.narrative}>
           <div><h4>{t.projects.challenge}</h4><p>{content.challenge}</p></div>
           <div><h4>{t.projects.outcome}</h4><p>{content.outcome}</p></div>

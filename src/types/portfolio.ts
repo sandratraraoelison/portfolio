@@ -23,8 +23,9 @@ export interface Project {
   challenge: string;
   approach: string[];
   outcome: string;
+  role: string;
   translations?: {
-    en?: Partial<Pick<Project, "title" | "description" | "imageAlt" | "context" | "challenge" | "approach" | "outcome">>;
+    en?: Partial<Pick<Project, "title" | "description" | "imageAlt" | "context" | "challenge" | "approach" | "outcome" | "role">>;
   };
 }
 

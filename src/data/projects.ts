@@ -14,6 +14,7 @@ export const projects: Project[] = [
     challenge: "Créer un coach IA qui conserve un contexte utile au fil des échanges, adapte son style à chaque utilisateur et respecte les choix de visibilité des informations personnelles.",
     approach: ["Personnaliser l’apparence, les traits et les niveaux de ton du coach pour guider son comportement et ses réponses", "Développer Guidance avec réponses progressives en SSE, historique, régénération et mémoires modifiables ; orchestrer les fournisseurs LLM côté NestJS", "Construire Soulprint à partir des échanges via une extraction asynchrone, avec confirmation des inférences par l’utilisateur et contrôle de leur visibilité", "Relier le coach aux espaces Insights, Growth et Soul dans les applications Next.js et Expo / React Native"],
     outcome: "Un espace Guidance pour dialoguer avec son coach IA et retrouver ses conversations. Les mémoires et les éléments Soulprint autorisés enrichissent le contexte du coach ; l’utilisateur peut confirmer, corriger ou rejeter les suggestions. Insights, Growth et Soul complètent l’expérience avec connaissance de soi, objectifs, compatibilité et messagerie privée.",
+    role: "Projet réalisé seul, de la conception au déploiement : personnalisation du coach, Guidance et streaming SSE, orchestration des fournisseurs LLM et extraction Soulprint côté NestJS, API et base PostgreSQL, applications Next.js et Expo / React Native, messagerie temps réel avec Socket.IO.",
     link: "https://soulmeet-web.vercel.app/",
     translations: {
       en: {
@@ -24,6 +25,7 @@ export const projects: Project[] = [
         challenge: "Build an AI coach that retains useful context across conversations, adapts its style to each user, and respects personal information visibility choices.",
         approach: ["Customize the coach’s appearance, traits, and tone levels to shape its behavior and responses", "Build Guidance with SSE streaming, history, regeneration, and editable memories; orchestrate LLM providers in NestJS", "Build Soulprint through asynchronous conversation extraction, with user confirmation of inferences and visibility controls", "Connect the coach to Insights, Growth, and Soul in the Next.js and Expo / React Native apps"],
         outcome: "A Guidance space for talking to an AI coach and revisiting conversations. Memories and permitted Soulprint entries enrich the coach’s context; users can confirm, correct, or dismiss suggestions. Insights, Growth, and Soul add self-understanding, goals, compatibility, and private messaging.",
+        role: "Built alone, from design to deployment: coach customization, Guidance and SSE streaming, LLM provider orchestration and Soulprint extraction in NestJS, API and PostgreSQL database, Next.js and Expo / React Native apps, real-time messaging with Socket.IO.",
       },
     },
   },
@@ -41,6 +43,7 @@ export const projects: Project[] = [
     challenge: "Traduire les règles du rami malagasy en un moteur fiable, tout en protégeant les cartes privées et en maintenant une partie cohérente entre plusieurs joueurs.",
     approach: ["Isoler les règles et les transitions de jeu dans un domaine TypeScript partagé", "Créer les salons, sessions invitées et actions validées par le serveur avec persistance SQLite", "Adapter la manipulation des cartes à la souris et au tactile, puis couvrir les parcours locaux et multijoueurs avec Vitest et Playwright"],
     outcome: "Une table interactive avec tri et déplacement des cartes, combinaisons, jokers et historique, complétée par des salons à code et la reconnexion aux parties en réseau.",
+    role: "Projet réalisé seul : moteur de jeu et règles du rami, API NestJS, salons à code et reconnexion aux parties en réseau, front Next.js, persistance SQLite et tests avec Vitest et Playwright.",
     github: "https://github.com/sandratraraoelison/card-game",
     translations: {
       en: {
@@ -51,6 +54,7 @@ export const projects: Project[] = [
         challenge: "Turn Malagasy rummy rules into a reliable engine while protecting private cards and keeping the game consistent across players.",
         approach: ["Isolate game rules and state transitions in a shared TypeScript domain", "Build rooms, guest sessions, and server-validated actions with SQLite persistence", "Support mouse and touch card interactions and cover local and multiplayer flows with Vitest and Playwright"],
         outcome: "An interactive table with card sorting and rearrangement, combinations, jokers, and history, alongside room codes and reconnection to online games.",
+        role: "Built alone: game engine and rummy rules, NestJS API, room codes and reconnection to online games, Next.js front end, SQLite persistence and tests with Vitest and Playwright.",
       },
     },
   },
@@ -68,6 +72,7 @@ export const projects: Project[] = [
     challenge: "Maintenir des calculs budgétaires cohérents et retrouver les données d’un même compte sur plusieurs appareils, avec une prise en charge des transactions hors ligne sur mobile.",
     approach: ["Isoler les règles de budget, de crédit et de financement des projets dans des domaines testables", "Relier le web et le mobile à une API NestJS avec authentification et stockage SQLite", "Créer les tableaux de bord et graphiques, puis intégrer un cache mobile et une file de synchronisation pour les transactions et la devise"],
     outcome: "Un suivi centralisé des finances avec budgets par catégorie, crédits et remboursements, objectifs de financement et statistiques business. L’interface propose le français et l’anglais, les thèmes clair et sombre et une devise configurable par compte.",
+    role: "Projet réalisé seul : règles de budget, de crédit et de financement, API NestJS avec authentification et SQLite, web Next.js, mobile Expo / React Native, cache hors ligne et file de synchronisation, graphiques Recharts.",
     github: "https://github.com/sandratraraoelison/budget-zen",
     translations: {
       en: {
@@ -78,6 +83,7 @@ export const projects: Project[] = [
         challenge: "Keep budget calculations consistent and share account data across devices while supporting offline transactions on mobile.",
         approach: ["Isolate budget, loan, and project funding rules in testable domains", "Connect web and mobile to a NestJS API with authentication and SQLite storage", "Build dashboards and charts, then add a mobile cache and a sync queue for transactions and currency preferences"],
         outcome: "Centralized financial tracking with category budgets, loans and repayments, funding goals, and business statistics. The interface supports French and English, light and dark themes, and a configurable account currency.",
+        role: "Built alone: budget, loan and funding rules, NestJS API with authentication and SQLite, Next.js web app, Expo / React Native mobile app, offline cache and sync queue, Recharts charts.",
       },
     },
   },

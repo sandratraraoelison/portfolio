@@ -27,6 +27,7 @@ export const fr = {
   projects: {
     journal: "Carnet de projets / sélection",
     processIntro: "Chaque dossier part d’un contexte réel : le besoin, la démarche, puis le résultat.",
+    roleLabel: "Mon rôle",
     challenge: "Le problème", approach: "La démarche", outcome: "Le résultat", learning: "Les étapes", process: "Démarche",
     filtersLabel: "Filtrer les dossiers par thème",
     categories: { all: "Tous", web: "Développement web", mobile: "Applications web & mobile" },
